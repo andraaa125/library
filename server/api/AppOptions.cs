@@ -6,7 +6,9 @@ public class AppOptions
 {
     [MinLength(1)]
     public string dbConnectionString { get; set; }
+
+    /*
     [MinLength(1)]
     public string JwtSecret { get; set; }
-    
+    */
 }
